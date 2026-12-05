@@ -5,3 +5,6 @@ Dev Global Jobs: Discover, Empower, Venture. We run a global job board that help
 Find [Jobs Near Me](https://devglobaljobs.com/jobs/all) and browse global jobs by category, location and experience level.
 
 Website: https://devglobaljobs.com/jobs/all
+
+Related: [Global Jobs Wire](https://globaljobswire.blogspot.com/)
+
